@@ -1,0 +1,153 @@
+﻿<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ქართული გემო — რესტორანი</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="neon-khinkali-bg"></div>
+    <header class="site-header">
+        <div class="header-left">
+            <div class="dropdown-wrapper">
+                <button id="menuToggleBtn" class="menu-btn" type="button" aria-expanded="false" aria-controls="dropdownMenu">
+                    ☰ მენიუ
+                </button>
+
+                <nav id="dropdownMenu" class="dropdown-menu" aria-label="მთავარი მენიუ">
+                    <a href="#home" class="dropdown-link">მთავარი</a>
+                    <button id="openMenuModalBtn" class="dropdown-link dropdown-btn-link" type="button">კერძების მენიუ</button>
+                    <a href="#contact" class="dropdown-link">კონტაქტი</a>
+                </nav>
+            </div>
+
+            <a href="#home" class="logo">ქართული გემო</a>
+        </div>
+
+        <button id="toggleThemeBtn" class="theme-btn" type="button">თემის შეცვლა</button>
+    </header>
+    <main id="home" class="page-main">
+        <section class="hero section">
+            <section class="gallery-section section">
+                <h2>ჩვენი გამორჩეული კერძები</h2>
+                <div class="dish-gallery">
+                    <article class="gallery-card">
+                        <img src="file:///C:\Users\nikoq\Downloads\khinkali.jpg.jpg" />
+                        <div class="gallery-card-body">
+                            <h3>ხინკალი ქალაქური</h3>
+                            <p>წვნიანი ხორცის შიგთავსითა და ახალი მწვანილით.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card">
+                        <img src="file:///C:\Users\nikoq\Downloads\khachapuri.jpg.jpg" />
+                        <div class="gallery-card-body">
+                            <h3>ხაჭაპური იმერული</h3>
+                            <p>ღუმელში გამომცხვარი მდნარი იმერული ყველით.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card">
+                        <img src="file:///C:\Users\nikoq\Downloads\mtsvadi.jpg.jpg" />
+                        <div class="gallery-card-body">
+                            <h3>მწვადი ღორის</h3>
+                            <p>ნაკვერჩხალზე შემწვარი ტყემლითა და ხახვით.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card">
+                        <img src="file:///C:\Users\nikoq\Downloads\shqmeruli.jpg.jpg" />
+                        <div class="gallery-card-body">
+                            <h3>შქმერული</h3>
+                            <p>ნივრისა და ნაღების სოუსში მოთუშული ქათმის კერძი.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </section>
+        <section id="contact" class="contact-section section">
+            <h2>კონტაქტი</h2>
+            <p><strong>მისამართი:</strong> რუსთაველის გამზირი, თბილისი</p>
+            <p><strong>სამუშაო საათები:</strong> ყოველდღე, 11:00 – 23:00</p>
+            <p>ელფოსტა: <a href="mailto:info@kartuligemo.ge">info@kartuligemo.ge</a></p>
+        </section>
+    </main>
+
+    <div id="dishModalOverlay" class="dish-modal-overlay" aria-hidden="true">
+        <div class="dish-modal" role="dialog" aria-modal="true" aria-labelledby="dishModalTitle">
+            <div class="dish-modal-header">
+                <h2 id="dishModalTitle">კერძების მენიუ</h2>
+                <button id="closeDishModalBtn" class="close-modal-btn" type="button" aria-label="დახურვა">✕</button>
+            </div>
+
+            <ul class="dish-list">
+                <li class="dish-row">
+                    <div>
+                        <strong>ხინკალი ქალაქური</strong>
+                        <p>წვნიანი ხორცის შიგთავსითა და მწვანილით.</p>
+                    </div>
+                    <span class="price">2.20 ₾</span>
+                </li>
+
+                <li class="dish-row">
+                    <div>
+                        <strong>მწვადი ღორის</strong>
+                        <p>ნაკვერჩხალზე შემწვარი ტყემლითა და ხახვით.</p>
+                    </div>
+                    <span class="price">24.00 ₾</span>
+                </li>
+
+                <li class="dish-row">
+                    <div>
+                        <strong>ხაჭაპური იმერული</strong>
+                        <p>ღუმელში გამომცხვარი მდნარი იმერული ყველით.</p>
+                    </div>
+                    <span class="price">18.00 ₾</span>
+                </li>
+
+                <li class="dish-row">
+                    <div>
+                        <strong>შქმერული</strong>
+                        <p>ნივრისა და ნაღების სოუსში მოთუშული ქათმის კერძი.</p>
+                    </div>
+                    <span class="price">22.00 ₾</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <!-- „მთავარი“ — სასადილოს მიმოხილვის ფანჯარა -->
+    <div id="homeModal" class="info-modal-backdrop" aria-hidden="true">
+        <div class="info-modal-box" role="dialog" aria-modal="true" aria-labelledby="homeModalTitle">
+            <button type="button" id="closeHomeModal" class="info-modal-close" aria-label="დახურვა">&times;</button>
+
+            <h2 id="homeModalTitle">რატომ „ქართული გემო“?</h2>
+            <p class="info-modal-text">
+                ყოველდღე ვამზადებთ ტრადიციულ ქართულ კერძებს ზედმეტი დანამატების გარეშე —
+                მხოლოდ ახალი ხორცი, ნატურალური ყველი, სურნელოვანი სანელებლები და ცხელი თონის სითბო.
+                ჩვენი მენიუ შექმნილია ისე, რომ ნებისმიერმა სტუმარმა იპოვოს თავისი ფავორიტი გემო
+                და ისიამოვნოს ნამდვილი ქართული სტუმართმოყვარეობით.
+            </p>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <strong>100% ახალი</strong>
+                    <span>ყოველდღიურად შერჩეული ინგრედიენტები</span>
+                </div>
+                <div class="stat-card">
+                    <strong>15 – 25 წთ</strong>
+                    <span>მომზადების საშუალო დრო</span>
+                </div>
+                <div class="stat-card">
+                    <strong>ოჯახური რეცეპტები</strong>
+                    <span>ტრადიციული ქართული სამზარეულო</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
